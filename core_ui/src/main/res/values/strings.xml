@@ -3,4 +3,5 @@
     <string name="auth_screen_login">Логин</string>
     <string name="auth_screen_password">Пароль</string>
     <string name="add_row">Добавить строку</string>
+    <string name="add_user">Добавить пользователя</string>
 </resources>
